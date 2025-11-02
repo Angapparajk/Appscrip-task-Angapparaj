@@ -1,0 +1,14 @@
+.footer-section{
+    width:80%;
+    margin: auto;
+}
+
+.first-section{
+    display: flex;
+    justify-content: space-between;
+}
+
+.second-section{
+    display: flex;
+    justify-content: space-between;
+}

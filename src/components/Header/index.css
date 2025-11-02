@@ -1,0 +1,44 @@
+.header{
+    padding:15px;
+    font-family: sans-serif;
+    width: 80%;
+    margin: auto;
+}
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  padding: 15px;
+}
+
+.top-section h1 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+}
+
+.menus{
+    display: flex;
+    gap:12px;
+    list-style-type: none;
+}
+
+.logo{
+    width:35px;
+    height: 35px;
+}
+
+.bottom-section{
+    display: flex;
+    gap:20px;
+    align-items: center;
+    list-style-type: none;
+    justify-content: center;
+    font-weight: bold;
+    margin: auto;
+    margin-top:40px;
+    margin-bottom: 20px;
+}
+
